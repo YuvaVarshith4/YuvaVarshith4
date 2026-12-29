@@ -15,11 +15,11 @@ I build experimental systems across programming languages, developer tooling, AI
 
 | Project | What it does | Stack |
 | --- | --- | --- |
-| [**Bug Capsule**](https://github.com/YuvaVarshith4/Bug-Capsule) | Captures reproducible web bugs and coordinates QA, validation, and automated fixes through a multi-agent workflow. | JavaScript, Node.js, Playwright, Docker |
+| [**The Pitch Visualizer**](https://github.com/YuvaVarshith4/the-pitch-visualizer) | An interactive visualization project for exploring cricket pitch data. | HTML, CSS, JavaScript |
 | [**SAST AI**](https://github.com/YuvaVarshith4/Sast-with-AI) | AI-powered static application security testing for pull requests and repositories. | Python, GitHub Actions, Gemini, AWS Bedrock, Ollama |
 | [**PsX**](https://github.com/YuvaVarshith4/PsX) | An experimental hybrid programming language inspired by Python, JavaScript, C++, and Ruby. | Python |
 | [**NetGenX Portal**](https://github.com/YuvaVarshith4/NetGenX-Portal) | Enterprise AI threat-recognition and alert testbed for security research and education. | React, FastAPI, Python |
-| [**The Pitch Visualizer**](https://github.com/YuvaVarshith4/the-pitch-visualizer) | An interactive visualization project for exploring cricket pitch data. | HTML, CSS, JavaScript |
+
 
 ## 🧰 Technologies
 
