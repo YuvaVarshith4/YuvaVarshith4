@@ -20,20 +20,21 @@ I build experimental systems across programming languages, developer tooling, AI
 | [**PsX**](https://github.com/YuvaVarshith4/PsX) | An experimental hybrid programming language inspired by Python, JavaScript, C++, and Ruby. | Python |
 | [**NetGenX Portal**](https://github.com/YuvaVarshith4/NetGenX-Portal) | Enterprise AI threat-recognition and alert testbed for security research and education. | React, FastAPI, Python |
 
-
 ## 🧰 Technologies
 
 ### Languages
+
 <p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,c,js,html,css" alt="Programming languages" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,c,js,html,css" alt="Python, C++, C, JavaScript, HTML, and CSS" />
 </p>
 
 ### Frameworks and Tools
+
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nodejs,fastapi,docker,git,githubactions,linux,vscode" alt="Frameworks and tools" />
+  <img src="https://skillicons.dev/icons?i=react,nodejs,fastapi,docker,git,githubactions,linux,vscode" alt="React, Node.js, FastAPI, Docker, Git, GitHub Actions, Linux, and VS Code" />
 </p>
 
-**Also working with:** Playwright · Static application security testing · GitHub Actions · Multi-agent systems · Ollama · Google Vertex AI · AWS Bedrock
+**Also working with:** Playwright · Static application security testing · Multi-agent systems · Ollama · Google Vertex AI · AWS Bedrock
 
 ## 📊 GitHub Activity
 
@@ -46,11 +47,11 @@ I build experimental systems across programming languages, developer tooling, AI
 
 ## 🌱 Currently Exploring
 
-- Building reliable multi-agent developer tools
-- AI-assisted application security testing
-- Programming language design and interpreters
-- Practical web automation and browser tooling
-- Open-source software and reproducible experiments
+- Data structures, algorithms, and problem-solving in C++
+- Full-stack development and backend system design
+- AI applications, agents, and workflow automation
+- Cloud infrastructure and deployment
+- Secure software development and AI security
 
 ## 🤝 Collaboration
 
